@@ -1,0 +1,11 @@
+*
+!.gitignore
+!.nojekyll
+!index.html
+!estilo.css
+!app.js
+!logica.js
+!sw.js
+!manifest.webmanifest
+!icono-180.png
+!icono-512.png
